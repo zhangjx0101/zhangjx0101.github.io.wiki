@@ -78,6 +78,14 @@ npm --version
 
 ### 1.5 安装 Claude Code
 
+**第一步：修改 PowerShell 执行策略**
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+```
+
+**第二步：安装**
+
 ```powershell
 npm install -g @anthropic-ai/claude-code
 ```
@@ -88,30 +96,27 @@ npm install -g @anthropic-ai/claude-code
 claude --version
 ```
 
-登录：
+**第三步：配置代理**
+
+> ⚠️ **注意**：macOS 上通过 `~/.claude/settings.json` 配置代理的方式在 Windows 上**不生效**。Windows 必须使用系统环境变量。
+
+```powershell
+[System.Environment]::SetEnvironmentVariable("HTTP_PROXY", "http://127.0.0.1:10808", "User")
+[System.Environment]::SetEnvironmentVariable("HTTPS_PROXY", "http://127.0.0.1:10808", "User")
+[System.Environment]::SetEnvironmentVariable("NO_PROXY", "localhost,127.0.0.1", "User")
+```
+
+> 端口号 `10808` 是 v2rayN 的默认 HTTP 代理端口，Clash for Windows 通常是 `7890`，请根据你的代理软件调整。
+
+设置完后 **关闭 PowerShell，重新打开**。
+
+**第四步：登录**
 
 ```powershell
 claude /login
 ```
 
-> **如果登录报 403**：和 macOS 一样，需要配置代理。在 PowerShell 中执行：
->
-> ```powershell
-> # 创建配置目录
-> mkdir -p $env:USERPROFILE\.claude
->
-> # 写入配置文件
-> @'
-> {
->   "env": {
->     "HTTP_PROXY": "http://127.0.0.1:10808",
->     "HTTPS_PROXY": "http://127.0.0.1:10808"
->   }
-> }
-> '@ | Out-File -Encoding utf8 "$env:USERPROFILE\.claude\settings.json"
-> ```
->
-> 端口号 `10808` 根据你的代理软件（v2rayN / Clash 等）实际端口调整。
+选择 Claude App 方式登录，浏览器弹出授权页面，授权即可成功。
 
 ### 1.6 安装代码编辑器（推荐）
 
@@ -250,7 +255,7 @@ claude
 |------|------|
 | 终端 | 推荐使用 **Windows Terminal** + **PowerShell 7**，体验最佳 |
 | 路径分隔符 | Claude Code 能自动处理 `\` 和 `/` 的差异，不需要担心 |
-| 代理配置 | 配置文件在 `%USERPROFILE%\.claude\settings.json` |
+| 代理配置 | 必须使用 **系统环境变量**（`settings.json` 在 Windows 上不生效），详见 [1.5 节](#15-安装-claude-code) |
 | 交互式命令 | `gh auth login` 等交互式命令需要在 Claude Code 外的终端运行 |
 | Shell 命令 | Claude Code 在 Windows 上会使用 PowerShell，语法和 macOS 的 bash/zsh 有差异 |
 
@@ -449,9 +454,9 @@ warning: LF will be replaced by CRLF
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
-### Q6：Claude Code 安装失败
+### Q6：Claude Code 安装或登录失败
 
-确保 Node.js 版本 >= 18：
+**安装失败**：确保 Node.js 版本 >= 18：
 
 ```powershell
 node --version
@@ -459,9 +464,20 @@ node --version
 
 如果版本过低，去 [nodejs.org](https://nodejs.org/) 下载最新 LTS 版本重新安装。
 
-如果 npm 安装报权限错误：
+如果 npm 安装报权限错误，以管理员身份打开 PowerShell 再执行：
 
 ```powershell
-# 以管理员身份打开 PowerShell，再执行
 npm install -g @anthropic-ai/claude-code
 ```
+
+**登录报 403**：代理未生效。`~/.claude/settings.json` 的代理配置在 Windows 上不被读取，必须使用系统环境变量：
+
+```powershell
+[System.Environment]::SetEnvironmentVariable("HTTP_PROXY", "http://127.0.0.1:10808", "User")
+[System.Environment]::SetEnvironmentVariable("HTTPS_PROXY", "http://127.0.0.1:10808", "User")
+[System.Environment]::SetEnvironmentVariable("NO_PROXY", "localhost,127.0.0.1", "User")
+```
+
+设置完后**关闭 PowerShell，重新打开**，再运行 `claude /login`。
+
+> 详细说明见 [[Windows 安装 Claude Code 常见问题|windows-claude-code-troubleshooting]]。
