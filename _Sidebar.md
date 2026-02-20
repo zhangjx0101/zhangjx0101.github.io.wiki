@@ -11,6 +11,15 @@
   - [腾讯云 DNS 配置](deployment-guide#q4腾讯云-dns-解析配置)
   - [域名提示已被占用](deployment-guide#q5github-自定义域名提示已被占用)
   - [HTTPS 无法勾选](deployment-guide#q6enforce-https-无法勾选)
+- [[macOS 日常使用指南|daily-usage-guide]]
+  - [项目目录说明](daily-usage-guide#一项目目录说明)
+  - [本地预览](daily-usage-guide#二本地预览)
+  - [常见修改操作](daily-usage-guide#三常见修改操作)
+  - [发布更新](daily-usage-guide#四发布更新)
+  - [中英文同步维护](daily-usage-guide#五中英文同步维护)
+  - [终端命令速查](daily-usage-guide#六常用终端命令速查)
+  - [Claude Code 辅助](daily-usage-guide#七使用-claude-code-辅助维护)
+  - [常见问题](daily-usage-guide#八常见问题)
 - [[Quarto 建站笔记|quarto-website-build-notes]]
   - [项目概述](quarto-website-build-notes#1-项目概述)
   - [问题与解决方案](quarto-website-build-notes#2-遇到的问题与解决方案)
