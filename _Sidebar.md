@@ -11,7 +11,7 @@
   - [腾讯云 DNS 配置](deployment-guide#q4腾讯云-dns-解析配置)
   - [域名提示已被占用](deployment-guide#q5github-自定义域名提示已被占用)
   - [HTTPS 无法勾选](deployment-guide#q6enforce-https-无法勾选)
-- [[macOS 日常使用指南|daily-usage-guide]]
+- [[macOS 使用指南|daily-usage-guide]]
   - [项目目录说明](daily-usage-guide#一项目目录说明)
   - [本地预览](daily-usage-guide#二本地预览)
   - [常见修改操作](daily-usage-guide#三常见修改操作)
@@ -20,6 +20,14 @@
   - [终端命令速查](daily-usage-guide#六常用终端命令速查)
   - [Claude Code 辅助](daily-usage-guide#七使用-claude-code-辅助维护)
   - [常见问题](daily-usage-guide#八常见问题)
+- [[Windows 使用指南|windows-setup-guide]]
+  - [环境准备](windows-setup-guide#一环境准备)
+  - [克隆仓库](windows-setup-guide#二克隆仓库)
+  - [日常使用](windows-setup-guide#三日常使用)
+  - [Windows 上的 Claude Code](windows-setup-guide#四在-windows-上使用-claude-code)
+  - [两台电脑协作](windows-setup-guide#五两台电脑协作工作流)
+  - [命令速查](windows-setup-guide#六windows-常用命令速查)
+  - [常见问题](windows-setup-guide#七常见问题)
 - [[Quarto 建站笔记|quarto-website-build-notes]]
   - [项目概述](quarto-website-build-notes#1-项目概述)
   - [问题与解决方案](quarto-website-build-notes#2-遇到的问题与解决方案)
