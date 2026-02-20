@@ -4,6 +4,7 @@ This wiki documents the development process and technical details of my bilingua
 
 ## Pages
 
+- **[[安装常见问题|installation-troubleshooting]]** — Claude Code 登录 403、Quarto 安装路径等问题的解决办法。
 - **[[Quarto 双语学术网站搭建笔记|quarto-website-build-notes]]** — 完整的建站过程记录，包括遇到的问题、解决方案、配置参考及 Claude Code 使用优化经验。
 
 ## Quick Links
