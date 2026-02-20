@@ -28,6 +28,15 @@
   - [腾讯云 DNS 配置](deployment-guide#q4腾讯云-dns-解析配置)
   - [域名提示已被占用](deployment-guide#q5github-自定义域名提示已被占用)
   - [HTTPS 无法勾选](deployment-guide#q6enforce-https-无法勾选)
+- [[Cloudflare CDN 配置|cloudflare-cdn-guide]]
+  - [为什么用 Cloudflare](cloudflare-cdn-guide#一为什么要用-cloudflare)
+  - [注册与添加域名](cloudflare-cdn-guide#二cloudflare-账号注册与域名添加)
+  - [DNS 记录配置](cloudflare-cdn-guide#三dns-记录配置)
+  - [更换 Nameserver](cloudflare-cdn-guide#四更换域名服务器nameserver)
+  - [SSL/TLS 配置](cloudflare-cdn-guide#五ssltls-配置)
+  - [自动清除缓存](cloudflare-cdn-guide#六github-actions-自动清除缓存)
+  - [验证配置](cloudflare-cdn-guide#七验证配置)
+  - [常见问题](cloudflare-cdn-guide#九常见问题)
 - [[Quarto 建站笔记|quarto-website-build-notes]]
   - [项目概述](quarto-website-build-notes#1-项目概述)
   - [问题与解决方案](quarto-website-build-notes#2-遇到的问题与解决方案)
