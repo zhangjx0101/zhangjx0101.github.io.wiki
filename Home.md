@@ -1,1 +1,13 @@
-Welcome to the zhangjx0101.github.io wiki!
+# Zhang Jiaxing's Academic Website Wiki
+
+This wiki documents the development process and technical details of my bilingual academic website ([zhangjx.com](https://zhangjx.com)).
+
+## Pages
+
+- **[[Quarto 双语学术网站搭建笔记|quarto-website-build-notes]]** — 完整的建站过程记录，包括遇到的问题、解决方案、配置参考及 Claude Code 使用优化经验。
+
+## Quick Links
+
+- Live site: [zhangjx.com](https://zhangjx.com)
+- Repository: [GitHub](https://github.com/zhangjx0101/zhangjx0101.github.io)
+- Built with: [Quarto](https://quarto.org/)
