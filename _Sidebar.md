@@ -4,6 +4,13 @@
 - [[安装常见问题|installation-troubleshooting]]
   - [Claude Code 登录 403](installation-troubleshooting#q1claude-code-登录失败显示-403)
   - [Quarto 命令找不到](installation-troubleshooting#q2quarto-安装后终端找不到命令)
+- [[Windows 安装 Claude Code|windows-claude-code-troubleshooting]]
+  - [npm 找不到](windows-claude-code-troubleshooting#q1npm-命令找不到)
+  - [登录报 403（代理）](windows-claude-code-troubleshooting#q2claude-code-登录报-403代理问题)
+  - [打开 PowerShell](windows-claude-code-troubleshooting#q3不知道怎么打开-powershell)
+  - [npm 权限错误](windows-claude-code-troubleshooting#q4npm-install-报权限错误)
+  - [claude 命令找不到](windows-claude-code-troubleshooting#q5安装后-claude-命令找不到)
+  - [Node.js 版本过低](windows-claude-code-troubleshooting#q6nodejs-版本过低)
 - [[macOS 使用指南|daily-usage-guide]]
   - [项目目录说明](daily-usage-guide#一项目目录说明)
   - [本地预览](daily-usage-guide#二本地预览)
